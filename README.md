@@ -49,9 +49,9 @@ See the [deployment documentation](scripts/deployment/README.md) for detailed in
 
 ## Audits and Security
 
-Curve DAO contracts have been audited by Trail of Bits and Quantstamp. These audit reports are made available on the [Curve website](https://docs.curve.finance/security/security/#security-audits).
+Curve DAO contracts have been audited by Trail of Bits and Quantstamp. These audit reports are made available on the [Curve website](https://docs.curve.finance/user/security/audits).
 
-There is also an active [bug bounty](https://docs.curve.finance/security/security/#bug-bounty) for issues which can lead to substantial loss of money, critical bugs such as a broken live-ness condition, or irreversible loss of funds.
+Report vulnerabilities privately to [security@curve.finance](mailto:security@curve.finance). See the [Bug Bounty Program](https://docs.curve.finance/user/security/bug-bounty) for scope, eligibility and rewards.
 
 ## Resources
 
